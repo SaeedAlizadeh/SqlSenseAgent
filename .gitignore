@@ -1,0 +1,6 @@
+bin/
+obj/
+*.db
+agent_log.txt
+.vs/
+.vscode/
